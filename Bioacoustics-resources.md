@@ -1,7 +1,7 @@
 This is the "bible" of bat bioacoustics, if you want to know everything about bats and their calls:
 
 Barataud, M. (2015): Acoustic ecology of European bats: Species identification, study of their habitats and foraging behaviour. -
-http://www.nhbs.com/title/199366/aco...-european-bats --> not only for european bat friends, the bioacoustics & methods section is universal
+http://www.nhbs.com/title/199366/acoustic-ecology-of-european-bats --> not only for european bat friends, the bioacoustics & methods section is universal
 
 There are many many nice websites on batcalls, here is a subjective choice:
 
