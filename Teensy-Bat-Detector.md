@@ -25,7 +25,7 @@ Specifications:
 -	Spectrogram as waterfall display
 -	Record function of the total audio spectrum for further analysis on the PC
 -	Playback = time expansion function of the recorded files
--	Costs: under 100,- € including case and battery (much cheaper in the USA, because you can order directly at PJRC) 
+-	Costs: under 100,- € including case and battery (a little cheaper in the USA, because you can order the Teensy parts directly at PJRC: http://www.pjrc.com/store/teensy36.html) 
 
 Parts list:
 -	Teensy 3.6 microcontroller [about 32,- €]
