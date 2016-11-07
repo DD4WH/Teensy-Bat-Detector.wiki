@@ -1,10 +1,12 @@
 The Teensy bat detector software will be explained here.
 
-## How to setup the software:
+###How to setup the software
 
 
-##How does the software work?
+###How does the software work?
+The MIC delivers the audio to the MIC input of the audio shield. The codec SGTL5000 digitizes the audio with a user-settable sample rate and gives tzhe samples through the I2S lines to the Teensy 3.6 microprocessor. The software running on the Teensy 3.6 uses several software libraries, including the audio library by Paul Stoffregen. The latter implements multiple predefined audio objects that can be used and set by the user. This is a semi-graphical representation of the audio chain flow inside the software:
 
+  
  
 
 
