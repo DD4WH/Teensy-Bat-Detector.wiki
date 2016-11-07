@@ -12,12 +12,20 @@ Parts list:
 -	Connection cable USB-A male to USB-micro-B male [5,- €]
 -	microSD card (at the moment, an old 2GB card (not HC, not class 10) works best)
 
+![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2124.JPG)
+
 How to assemble the hardware?
 1.)	Solder headers to the Teensy audio board
+
 2.)	Solder headers to all the Teensy 3.6 pin holes (carefully watch the photos!
+
 3.)	Plug Teensy 3.6 and Teensy audio board together
+![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2148.JPG)
 4.)	Solder the Microphone to the MIC input on the audio board
+
 5.)	Solder headers to the TFT holes
+
 6.)	Connect TFT with Teensy by using 9 jumper wires
+
 7.)	Connect push buttons to the corresponding pins  
-8.)	
+	
