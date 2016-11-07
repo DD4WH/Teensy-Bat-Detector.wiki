@@ -1,0 +1,1 @@
+the hardware will be explained here
