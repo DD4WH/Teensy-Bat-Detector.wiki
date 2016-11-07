@@ -11,6 +11,6 @@ http://blog.batdetective.org/
 
 http://www.batecho.eu/
 
-https://www.researchgate.net/profile...ication_detail
+https://www.researchgate.net/profile/Kate_Jones/publication/267212641_Challenges_of_Using_Bioacoustics_to_Globally_Monitor_Bats/links/54bac7a30cf24e50e94036cf.pdf?origin=publication_detail
 
 If you live in the northern hemisphere, we are very near to the end of the bat season, before the bats go to their wintering grounds. But if you live in a city, it could be worth going outside when the sun goes down and try to detect the last bats of the mating season doing their courtship calls.
