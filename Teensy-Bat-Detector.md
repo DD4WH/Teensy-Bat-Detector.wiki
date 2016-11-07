@@ -14,7 +14,7 @@ For semiprofessional use, a bat detector must be able to do the following:
 
 What is the difference between a professional bat detector and the Teensy Bat Detector ?
 -	The microphone used in the Teensy bat detector is a very cheap electret microphone which does not span the whole frequency range used by bats
--	Highest possible sample rate setting of 192ksps gives a possible highest detection frequency (if the mic allows this) of 96kHz, which is quite high, but not high enough to allow detection of all the bat species (eg. horseshoe bats, Myotis species)
+-	Highest possible sample rate setting of 192ksps gives a possible highest detection frequency (if the mic allows this) of 96kHz, which is quite high, but not high enough to allow detection of all the bat species (eg. horseshoe bats, highest parts of Myotis species calls)
 -	At the moment, recording is possible in high quality at 96ksps, but with higher sample rates there is some digital noise involved
 
 Specifications:
