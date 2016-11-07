@@ -27,17 +27,5 @@ Specifications:
 -	Playback = time expansion function of the recorded files
 -	Costs: under 100,- € including case and battery (a little cheaper in the USA, because you can order the Teensy parts directly at PJRC: http://www.pjrc.com/store/teensy36.html) 
 
-Parts list:
--	Teensy 3.6 microcontroller [about 32,- €]
--	Teensy audio board [about 16,- €]
--	TFT ILI9341 LCD screen 2.4“ or 2.8“ [10,- to 30,- €]
--	Electret microphone [from 0,65 to 5,- €]
--	Push buttons [about 5,- €]
--	Jumper Wires [3,- €]
--	Headers [3,- €]
--	LiPo battery [10,- €]
--	LiPo USB charger [5,- €]
--	Case [from 5,- to 25,- €]
-
 Software wishlist
 -	Realtime frequency translation
