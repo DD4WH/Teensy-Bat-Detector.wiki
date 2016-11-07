@@ -11,7 +11,9 @@ For semiprofessional use, a bat detector must be able to do the following:
 -	Record ultrasound on SD card for later analysis with computer software
 -	Spectrum display of the ultrasound (frequency vs. Audio power level)
 -	Spectrogram display = waterfall display (frequency vs. Time vs. Audio Power level)
-https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2166.JPG
+
+![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2166.JPG)
+
 What is the difference between a professional bat detector and the Teensy Bat Detector ?
 -	The microphone used in the Teensy bat detector is a very cheap electret microphone which does not span the whole frequency range used by bats
 -	Highest possible sample rate setting of 192ksps gives a possible highest detection frequency (if the mic allows this) of 96kHz, which is quite high, but not high enough to allow detection of all the bat species (eg. horseshoe bats, highest parts of Myotis species calls)
