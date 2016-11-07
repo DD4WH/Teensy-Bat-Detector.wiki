@@ -11,25 +11,26 @@ For semiprofessional use, a bat detector must be able to do the following:
 -	Record ultrasound on SD card for later analysis with computer software
 -	Spectrum display of the ultrasound (frequency vs. Audio power level)
 -	Spectrogram display = waterfall display (frequency vs. Time vs. Audio Power level)
-Why is this bat detector not suitable for professional bat work?
--	The microphone used is a very cheap electret microphone which does not span the whole frequency range used by bats
+
+What is the difference between a professional bat detector and the Teensy Bat Detector ?
+-	The microphone used in the Teensy bat detector is a very cheap electret microphone which does not span the whole frequency range used by bats
 -	Highest possible sample rate setting of 192ksps gives a possible highest detection frequency (if the mic allows this) of 96kHz, which is quite high, but not high enough to allow detection of all the bat species (eg. horseshoe bats, Myotis species)
 -	At the moment, recording is possible in high quality at 96ksps, but with higher sample rates there is some digital noise involved
 
 Specifications:
 -	0 to 48kHz frequency span (96kHz is possible, but experimental at the moment)
--	Heterodyne detection  Audio
+-	Heterodyne detection = audible audio in realtime
 -	Automatic Bat peak frequency display in heterodyne mode
 -	Spectrum display
 -	Spectrogram as waterfall display
 -	Record function of the total audio spectrum for further analysis on the PC
 -	Playback = time expansion function of the recorded files
--	Costs: about 100,- € including case and battery 
+-	Costs: under 100,- € including case and battery (much cheaper in the USA, because you can order directly at PJRC) 
 
 Parts list:
 -	Teensy 3.6 microcontroller [about 32,- €]
 -	Teensy audio board [about 16,- €]
--	TFT LCD screen 2.4“ or 2.8“ [10,- to 30,- €]
+-	TFT ILI9341 LCD screen 2.4“ or 2.8“ [10,- to 30,- €]
 -	Electret microphone [from 0,65 to 5,- €]
 -	Push buttons [about 5,- €]
 -	Jumper Wires [3,- €]
