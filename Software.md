@@ -1,11 +1,16 @@
 ###How to setup the software
-- Arduino
-- Teensyduino
-- USB driver
-- Board: Teensy 3.6
-- USB type: Serial
-- CPU speed 180MHz
-- Programmer AVR ISP
+- Install Arduino
+- Install Teensyduino beta3 / also installs USB driver for the Teensy 3.6
+- copy library uSDFS into Arduino folder
+- open Arduino software
+- open .ino-file containing the Bat Detector script
+- Tools --> 
+Board: Teensy 3.6
+USB type: Serial
+CPU speed: 180MHz
+Programmer: AVR ISP
+- upload
+- Bat Detector starts scanning!
 
 ###How does the software work?
 The MIC delivers the audio to the MIC input of the audio shield. The codec SGTL5000 digitizes the audio with a user-settable sample rate and gives the samples through the I2S lines to the Teensy 3.6 microprocessor. The software running on the Teensy 3.6 uses several software libraries, including the audio library by Paul Stoffregen. The latter implements multiple predefined audio objects that can be used and set by the user. This is a semi-graphical representation of the audio chain flow inside the software (the names of the objects correspond to those on the software):
