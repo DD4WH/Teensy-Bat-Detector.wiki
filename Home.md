@@ -1,7 +1,7 @@
 The aim of this project is to provide students and other naturalists interested in bat bioacoustics with a bat detector that is cost-efficient, but at the same time fulfilling semiprofessional needs.
 
 Barataud (2015) is surely the most important book on the  bioacoustics of bats. In his chapter on technical developments, he asks: „What improvements  can we still dream of?“ and gives an answer himself: „First of all, some reduction in the price of these items. Let us hope that the constantly increasing number of naturalists interested in this field throughout the world will be paralleled by a corresponding fall in the market price of bat detectors, because good quality equipment is still prohibitively expensive.“ 
-![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2157.JPG)
+![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2172.JPG)
 Well, this is exactly what the Teensy Bat Detector is meant to be: a cost-effective yet very powerful bat detector with heterodyne, time expansion, recording on SD, spectrum and spectrogram display etc. The price is one fifth to one tenth of the usual price you would pay for these features if you bought a commercial detector. However, there is a price you have to pay: Do-It-Yourself ! You build the components together and you provide the battery, push buttons and a case. That´s all! Additionally, the Teensy Bat Detector is one of the few bat detectors with open source software and can easily be extended and upgraded by software with very simple Arduino programming tools.
 
 
@@ -12,7 +12,7 @@ For semiprofessional use, a bat detector must be able to do the following:
 -	Spectrum display of the ultrasound (frequency vs. Audio power level)
 -	Spectrogram display = waterfall display (frequency vs. Time vs. Audio Power level)
 
-![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2166.JPG)
+![](https://github.com/DD4WH/Teensy-Bat-Detector/blob/master/IMG_2176.JPG)
 
 What is the difference between a professional bat detector and the Teensy Bat Detector ?
 -	The microphone used in the Teensy bat detector is a very cheap electret microphone which does not span the whole frequency range used by bats
