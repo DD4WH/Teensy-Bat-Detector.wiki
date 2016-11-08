@@ -20,7 +20,7 @@ What is the difference between a professional bat detector and the Teensy Bat De
 -	At the moment, recording is possible in high quality at 96ksps, but with higher sample rates there is some digital noise involved
 
 Specifications:
--	0 to 48kHz frequency span (96kHz is possible, but experimental at the moment)
+-	0 to 96kHz frequency span (96kHz is possible only with a suitable microphone)
 -	Heterodyne detection = audible audio in realtime
 -	Automatic Bat peak frequency display in heterodyne mode
 -	Spectrum display
