@@ -5,7 +5,7 @@ Barataud (2015) is surely the most important book on the  bioacoustics of bats. 
 Well, this is exactly what the Teensy Bat Detector is meant to be: a cost-effective yet very powerful bat detector with heterodyne, time expansion, recording on SD, spectrum and spectrogram display etc. The price is one fifth to one tenth of the usual price you would pay for these features if you bought a commercial detector. However, there is a price you have to pay: Do-It-Yourself ! You build the components together and you provide the battery, push buttons and a case. That´s all! Additionally, the Teensy Bat Detector is one of the few bat detectors with open source software and can easily be extended and upgraded by software with very simple Arduino programming tools.
 
 
-For semiprofessional use, a bat detector must be able to do the following:
+For semiprofessional use, a bat detector must be able to do the following (and the Teensy Bat Detector can actually do all that ;-)):
 -	Heterodyne frequency translation
 -	Time expansion by playback of ultrasonic recordings in slower speed
 -	Record ultrasound on SD card for later analysis with computer software
